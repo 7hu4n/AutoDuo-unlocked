@@ -3,7 +3,7 @@
 // @version      1.0
 // @author       DevX, cracked by 7hu4n
 // @namespace    http://tampermonkey.net/
-// @description  wp
+// @description  scientists reveal the 
 // @match        https://*.duolingo.com/*
 // @match        https://*.duolingo.cn/*
 // @grant        none
